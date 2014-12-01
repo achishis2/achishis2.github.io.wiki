@@ -13,6 +13,7 @@ If you installed java 7 from any other PPA and you are having problem with java 
     sudo apt-get update
 
 when apt-get is not working,
+
     $ sudo vi /etc/apt/apt.conf
 
     Acquire::http::proxy "http://168.219.61.252:8080/";
