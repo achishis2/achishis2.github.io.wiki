@@ -12,6 +12,12 @@ If you installed java 7 from any other PPA and you are having problem with java 
     sudo rm /etc/apt/sources.list.d/*java*
     sudo apt-get update
 
+when apt-get is not working,
+    $ sudo vi /etc/apt/apt.conf
+
+    Acquire::http::proxy "http://168.219.61.252:8080/";
+    Acquire::https::proxy "https://168.219.61.252:8080/";
+
 Install oracle java 7 in ubuntu 13.04/12.10/12.04
 
 Open the terminal and run the following commands
