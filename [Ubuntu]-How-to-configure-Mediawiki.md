@@ -40,3 +40,10 @@ To use shortURL:
 4. Restart Apache server
 
     $ sudo /etc/init.d/apache2 restart
+
+5. add to LocalSettings.php:
+
+## https://www.mediawiki.org/wiki/Manual:Short_URL
+$wgScriptPath = "/w";
+$wgArticlePath = "/wiki/$1";
+
