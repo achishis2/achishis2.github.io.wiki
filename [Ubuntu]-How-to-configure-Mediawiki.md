@@ -43,7 +43,8 @@ To use shortURL:
 
 5. add to LocalSettings.php:
 
+```
     ## https://www.mediawiki.org/wiki/Manual:Short_URL
     $wgScriptPath = "/w";
     $wgArticlePath = "/wiki/$1";
-
+```
