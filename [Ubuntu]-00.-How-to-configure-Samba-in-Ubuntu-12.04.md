@@ -29,18 +29,24 @@ Backup the smb.conf file, and create the new one:
    writable = yes
    guest ok = yes
    read only = no
+   create mask = 0755
+   directory mask = 0755
 [private]
    path = /home/tk/z/private
    valid users = @smbgrp
    browsable = yes
    writable = yes
    guest ok = no
+   create mask = 0755
+   directory mask = 0755
 [workspace]
    path = /home/tk/z/workspace
    browsable =yes
    writable = yes
    guest ok = yes
    read only = no
+   create mask = 0755
+   directory mask = 0755
 ```
 
     $ sudo mkdir /home/tk/z/public
