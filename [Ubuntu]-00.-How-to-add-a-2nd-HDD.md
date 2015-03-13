@@ -73,7 +73,7 @@ Create a directory for a mount point
 
 Mount 2nd HDD
 
-    $ sudo mount /dev/sdb1 /mnt/sdb1 -t ext4
+    $ sudo mount /dev/sdb1 /home/tk/z -t ext4
 
 In case, you did not have permission...
 
@@ -87,7 +87,7 @@ Mount 2nd HDD permanently
 
 Add following line at the end of the file:
 
-    /dev/sdb1        /mnt/sdb1     ext4    defaults        0       0
+    /dev/sdb1        /home/tk/z     ext4    defaults        0       0
 
 Reboot or
 
