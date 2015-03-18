@@ -40,7 +40,7 @@ Backup the smb.conf file, and create the new one:
    create mask = 0755
    directory mask = 0755
 [workspace]
-   path = /home/tk/z/workspace
+   path = /home/tk/workspace
    browsable =yes
    writable = yes
    guest ok = yes
