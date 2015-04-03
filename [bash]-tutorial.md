@@ -1,3 +1,5 @@
+http://linuxconfig.org/bash-scripting-tutorial
+
 $ vi predefined.sh
 
     #!/bin/bash
@@ -23,3 +25,47 @@ $ ./predefined.sh test pre arguments here
     test pre arguments  -> args=("$@"); echo ${args[0]} ${args[1]} ${args[2]}
     test pre arguments here  -> echo $@
     Number of arguments passed: 4  -> echo Number of arguments passed: $#
+
+***
+
+$ vi bash_backticks.sh
+
+    #!/bin/bash
+    # use backticks " ` ` " to execute shell command
+    echo `uname -o`
+    # executing bash command without backticks
+    echo uname -o
+
+$ ./bash_backticks.sh
+
+    $ ./bash_backticks.sh 
+    GNU/Linux
+    uname -o
+
+***
+
+$ vi while.sh
+
+    #!/bin/bash
+    while [[ $# > 0 ]]; do
+        case "$1" in
+            --a)
+                echo $1
+                echo $#
+                ;;
+            b)
+                echo $#
+                ;;
+            c)
+                echo $#
+                ;;
+        esac
+        shift;
+    done
+
+$ ./while.sh --a b c
+    --a
+    3
+    2
+    1
+
