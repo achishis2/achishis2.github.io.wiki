@@ -1,46 +1,9 @@
 http://linuxconfig.org/bash-scripting-tutorial
 
-$ vi predefined.sh
-
-    #!/bin/bash
-    # use predefined variables to access passed arguments
-    #echo arguments to the shell
-    echo $1 $2 $3 ' -> echo $1 $2 $3'
-
-    # We can also store arguments from bash command line in special array
-    args=("$@")
-    #echo arguments to the shell
-    echo ${args[0]} ${args[1]} ${args[2]} ' -> args=("$@"); echo ${args[0]} ${args[1]} ${args[2]}'
-
-    #use $@ to print out all arguments at once
-    echo $@ ' -> echo $@'
-
-    # use $# variable to print out
-    # number of arguments passed to the bash script
-    echo Number of arguments passed: $# ' -> echo Number of arguments passed: $#'
-
-$ ./predefined.sh test pre arguments here
-
-    test pre arguments  -> echo $1 $2 $3
-    test pre arguments  -> args=("$@"); echo ${args[0]} ${args[1]} ${args[2]}
-    test pre arguments here  -> echo $@
-    Number of arguments passed: 4  -> echo Number of arguments passed: $#
-
-***
-
-$ vi bash_backticks.sh
-
-    #!/bin/bash
-    # use backticks " ` ` " to execute shell command
-    echo `uname -o`
-    # executing bash command without backticks
-    echo uname -o
-
-$ ./bash_backticks.sh
-
-    $ ./bash_backticks.sh 
-    GNU/Linux
-    uname -o
+http://linuxconfig.org/bash-scripting-tutorial#h4-passing-arguments-to-the-bash-script
+http://linuxconfig.org/bash-scripting-tutorial#h5-executing-shell-commands-with-bash
+http://linuxconfig.org/bash-scripting-tutorial#h10-bash-comparisons
+http://linuxconfig.org/bash-scripting-tutorial#h11-bash-file-testing
 
 ***
 
