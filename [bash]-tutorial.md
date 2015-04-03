@@ -64,6 +64,7 @@ $ vi while.sh
     done
 
 $ ./while.sh --a b c
+
     --a
     3
     2
