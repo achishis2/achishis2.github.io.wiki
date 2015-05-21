@@ -38,27 +38,27 @@
 
     {
     	"folders":
-    		[
-    			{
-    				"follow_symlinks": true,
-    				"path": "src", // m40 beta의 최상위 폴더로 지정 
-    				"file_exclude_patterns": [
-    					"*.vcproj",
-    					"*.vcxproj",
-    					"*.sln",
-    					"*.gitignore",
-    					"*.gitmodules",
-    					"*.vcxproj.*"
-    				],
-    				"folder_exclude_patterns": [
-    					"build",
-    					"out",
-    					".git",
-    					"Debug",
-    					"Release"
-    				]
-    			}
-    		],
+    	[
+    		{
+    			"follow_symlinks": true,
+    			"path": "src", // m40 beta의 최상위 폴더로 지정 
+    			"file_exclude_patterns": [
+    				"*.vcproj",
+    				"*.vcxproj",
+    				"*.sln",
+    				"*.gitignore",
+    				"*.gitmodules",
+    				"*.vcxproj.*"
+    			],
+    			"folder_exclude_patterns": [
+    				"build",
+    				"out",
+    				".git",
+    				"Debug",
+    				"Release"
+    			]
+    		}
+    	],
     	"settings": {
     		"ctags_extra_tag_files": [
     			"/home/tk/workspace/ct/beta/m42_2311_t/src/.tags" // 3.1 에서 indexing한 ctag 파일 경로로 설정
