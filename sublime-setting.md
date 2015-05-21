@@ -8,19 +8,20 @@
  
 3. ctag indexing 방법
 3.1 m40 소스폴더 제일 상위로 이동하여 아래 커맨드 (본인이 원하는 취향에 따라 exclude 추가 가능)
-ctags --languages=c++ --exclude=.git --exclude=build --exclude=out -R -f .tags
+    ctags --languages=c++ --exclude=.git --exclude=build --exclude=out -R -f .tags
  
 4. cscope
 4.1 위와 동일한 위치에서 아래커맨드 통해 cscope 파일 생성
-find . -type f -and \( -name "*.c" -o -name "*.h" -o -name "*.cc" -o -name '*.cpp' -o -name '*.s' -o -name 'S' -o -name 'mm' \) -print > cscope.files
+    find . -type f -and \( -name "*.c" -o -name "*.h" -o -name "*.cc" -o -name '*.cpp' -o -name '*.s' -o -name 'S' -o -name 'mm' \) -print > cscope.files
 4.2 db 파일 생성
-cscope -i cscope.files
+    cscope -i cscope.files
  
 5. sublime text 프로젝트 생성
 5.1 sublime text 실행시킨 상태에서 위에서 얘기한 최상위 폴더를 drag & drop
 5.2 project > save project as 하여 원하는 위치에 프로젝트 파일 저장 (예 : test.sublme-project)
 5.3 close project
 5.4 File > open file 하여 5.2에서 만든 프로젝트 파일(test.sublme-project) 열어서 아래와 같이 수정
+
 `
 {
 	"folders":
