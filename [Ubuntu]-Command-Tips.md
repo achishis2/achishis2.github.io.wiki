@@ -12,7 +12,7 @@ Total size of current folder
 
 Size of each conatining folder
 
-    $ du -h --max-depth=1 (du -sh *)
+    $ du -h --max-depth=1 (= du -sh *)
     if you want to go deeper...
     $ du -h --max-depth=2
     If you want to know specific folder
