@@ -21,7 +21,7 @@ cscope -i cscope.files
 5.2 project > save project as 하여 원하는 위치에 프로젝트 파일 저장 (예 : test.sublme-project)
 5.3 close project
 5.4 File > open file 하여 5.2에서 만든 프로젝트 파일(test.sublme-project) 열어서 아래와 같이 수정
-
+`
 {
 	"folders":
 		[
@@ -51,7 +51,7 @@ cscope -i cscope.files
 		]
 	}
 }
-
+`
 5.5 파일 저장후 프로그램 종료
 5.6 Project > Open project 통해 프로젝트 오픈
  
