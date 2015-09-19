@@ -4,7 +4,8 @@
 
 2.1 package controll 설치 > https://packagecontrol.io/installation
 
-2.2 install package 실행 > Ctrl+shift+p (or 메뉴)
+2.2 sublime > preference > package control or Ctrl+shift+p
+    package control: install package 클릭
 
 2.3 ctags plugin 검색 & 설치
 
